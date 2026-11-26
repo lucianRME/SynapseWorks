@@ -90,15 +90,15 @@ RME: Private PDF Scanner is a privacy-first Android document scanner publicly av
 - Data processed locally:
   - Scanned or imported pages, OCR text, searchable-PDF text layers, document-tool outputs, and portable backups
 - Storage and export:
-  - Saved documents, thumbnails, metadata, folders, and optional OCR text can remain in an app-private local library
+  - Saved documents, thumbnails, metadata, folders and recognized text remain in the private library. Deletion moves a document to the Recycle bin, where it can be restored or permanently removed. New portable backups exclude bin items.
   - Temporary app-private processing or share files may be created
   - Final destinations are selected by the user through Android SAF
   - Files are shared only after the user selects a target in Android Sharesheet
   - Android automatic backup and device transfer are disabled; portable backup and restore are user initiated
 - Runtime notes:
   - No RME PDF Scanner account, ads, analytics, tracking, proprietary backend, or cloud storage
-  - Neither the `INTERNET` nor `ACCESS_NETWORK_STATE` permission, and no direct camera permission request by RME PDF Scanner
-  - Google ML Kit scanner resources and optional OCR models may be delivered through Google Play services
+  - RME declares neither `INTERNET` nor `ACCESS_NETWORK_STATE`. Its own capture modes request camera access when used. Users can also import a file or choose the optional Google scanner, which manages its own controls.
+  - Google Play services can deliver scanner resources and optional OCR models. The Play edition also offers user-selected offline translation packs on supported devices. Play handles those downloads and any review the user chooses to submit.
   - Google ML Kit may transmit encrypted technical diagnostics; this is not RME PDF Scanner analytics and, according to Google's documentation, does not include document images, text input, or recognition output
 
 ## Credential handling confirmation

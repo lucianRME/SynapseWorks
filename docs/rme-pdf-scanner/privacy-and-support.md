@@ -1,7 +1,6 @@
 ---
 description: >-
-  Privacy, local storage, Google ML Kit resource delivery and diagnostics, and
-  support guidance for RME: Private PDF Scanner.
+  How RME 1.8.0 uses the camera, stores deleted documents, handles language packs and shares files you choose.
 ---
 
 # RME: Private PDF Scanner — Privacy and Support
@@ -33,7 +32,7 @@ The [RME PDF Scanner Privacy Policy](https://synapseworks.org/rme-pdf-scanner/pr
 - An app-private local library only when the user chooses **Save to RME**
 - User-initiated portable backup and restore, with optional password protection
 
-RME PDF Scanner declares neither the `INTERNET` nor `ACCESS_NETWORK_STATE` permission and does not request camera permission directly. Camera scanning is provided by Google ML Kit Document Scanner. It also declares no broad-storage, account, location, contacts, microphone, phone, or advertising permission.
+RME requests Android camera permission when you choose an in-app capture mode. You can decline and import an existing photo or PDF. The optional **Tools → Google auto scan** screen manages its own camera access. RME declares neither `INTERNET` nor `ACCESS_NETWORK_STATE` and requests no broad storage access. Saving a reviewed business card as a contact opens the Android contact editor. You decide whether to save it and to which account.
 
 An unsaved session is not recovered after process death. When the user explicitly saves a document to RME, the app stores page copies, thumbnails, metadata, folder assignments, edits, and any explicitly recognized text needed for local search in private app storage. Android automatic backup and device transfer are disabled for this data.
 
@@ -41,11 +40,13 @@ An unsaved session is not recovered after process death. When the user explicitl
 
 The user chooses save destinations through Android SAF and share targets through the Android Sharesheet. External storage providers, viewers, and receiving apps have their own policies. RME PDF Scanner does not receive external-provider account credentials.
 
-Google ML Kit performs document scanning and OCR content processing on the device. Latin recognition is bundled. Optional Chinese, Japanese, Korean, and Devanagari models, as well as scanner resources, may be downloaded or updated by Google Play services. ML Kit may transmit encrypted technical diagnostics, such as device or app information, configuration, performance or error data, and installation identifiers. This is SDK behavior, not RME PDF Scanner-operated analytics or tracking; according to Google's ML Kit documentation, it does not include document images, text input, or recognition output.
+Google ML Kit processes scan and OCR content on-device. Latin recognition is bundled. Google Play services may download scanner components and optional Chinese, Japanese, Korean or Devanagari OCR models. ML Kit may send encrypted technical diagnostics to Google, including app and device information, installation identifiers, feature use and errors. According to Google, these diagnostics exclude document images, text input and recognition output.
+
+Translation is separate from OCR. On supported devices the Play edition downloads a language pack only after you choose it. The pack request identifies the pack, and Google Play handles delivery. Your scan, recognized text and translation stay on-device during translation. If you choose to rate the app, Google Play handles the rating and any review you submit. See the [public privacy policy](https://synapseworks.org/rme-pdf-scanner/privacy/) for both disclosures.
 
 ## Retention and deletion
 
-Saved library documents remain in app-private storage until the user deletes the document, clears app data, or uninstalls RME. Deleting a document permanently removes RME's page copies, thumbnail, metadata, and indexed OCR text; it never deletes the external files originally imported. Deleting a folder keeps its documents and moves them out of that folder. Version 1.7.1 makes deletion recovery more reliable and conservatively cleans private files that can be safely identified as leftovers from earlier interrupted deletions.
+Deleting a saved document moves it to the app-private **Recycle bin**. It disappears from active library search and is excluded from new portable backups. You can restore it until you permanently delete it, empty the bin or clear the app’s data. Uninstalling also removes the private library. Permanent deletion leaves imported originals, previously exported files and existing backups in their own locations. Deleting a folder moves its documents out of that folder.
 
 Exports, shared files, clipboard contents, and portable backups are controlled separately by Android and the destination or receiving app. A password-protected backup keeps its password under the user's control; do not lose it or include it in a support report.
 

@@ -46,7 +46,7 @@ Submit Guard is a Chrome extension for safer everyday web use. It is not a Jira 
 - Website: [Submit Guard product page](https://synapseworks.org/products/submit-guard/).
 
 ### Android Apps
-RME: Private PDF Scanner is a privacy-first Android document scanner with a private on-device library, multilingual OCR, searchable PDFs, safer-sharing tools, portable backup, and user-controlled export. It is publicly available on [Google Play](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor). Current stable version: **1.7.1**.
+[RME: Private PDF Scanner 1.8.0](rme-pdf-scanner/overview.md) scans documents, splits book spreads and recognizes text on Android. You can export searchable PDFs and supported Office formats, fill compatible forms, and translate recognized text offline on supported devices. See [Getting started](rme-pdf-scanner/getting-started.md) for installation channels and your first scan.
 
 - [RME: Private PDF Scanner overview](rme-pdf-scanner/overview.md) - local scanning, library management, OCR, document tools, backup, and export.
 - Website: [RME: Private PDF Scanner product page](https://synapseworks.org/rme-pdf-scanner/).

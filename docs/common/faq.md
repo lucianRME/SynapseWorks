@@ -45,13 +45,17 @@ No. Jira credentials are not stored by SynapseWorks Jira apps.
 No. Submit Guard is a Chrome extension for browser workflows.
 
 ### Is RME PDF Scanner publicly available on Google Play?
-Yes. RME: Private PDF Scanner is publicly available on [Google Play](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor). The current stable version is **1.7.1**. The latest stable APK is also available from [GitHub Releases](https://github.com/lucianRME/rme-pdf-scanner/releases/latest). For signing-channel and backup guidance, see [Getting started](../rme-pdf-scanner/getting-started.md).
+Yes. Use the [Google Play listing](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor) to update a Play installation. The [1.8.0 standalone APK](https://github.com/lucianRME/rme-pdf-scanner/releases/tag/v1.8.0) is also available. Play and standalone editions use different signing certificates. See [Getting started](../rme-pdf-scanner/getting-started.md) before switching.
 
 ### Does RME PDF Scanner upload documents to SynapseWorks?
-No. RME PDF Scanner processes document content on the device and has no proprietary document backend or cloud library. A user can explicitly save documents in an app-private local library. Files leave the app only when the user chooses an Android SAF destination or Android Sharesheet target.
+No. Scanning, OCR and supported translation run on the device. **Save to RME** keeps a private library copy. You choose whether to export, share or copy content to the clipboard. See [Privacy and support](../rme-pdf-scanner/privacy-and-support.md) for Google resource downloads, SDK diagnostics and handling by receiving apps.
 
 ### Can I move my RME library to another installation or phone?
-Yes. Create a portable RME backup, optionally protect it with a password, and choose its destination through Android's system file picker. Confirm that you can access the backup before uninstalling or changing between the differently signed Google Play and GitHub APK channels.
+Yes. Restore any items you want to keep from the **Recycle bin** first. Create a portable backup, optionally protect it with a password, and verify that you can access the file before uninstalling RME or switching installation channels.
+
+### Why did 1.7.2 refuse my camera photo?
+
+Version 1.7.2 could reject ordinary high-resolution photos before preparing a smaller working image. Update to 1.8.0 and retry the original through **Import**. The fix was verified with 13 MP and 48 MP photos. Safety limits still apply. See [photo import troubleshooting](../rme-pdf-scanner/getting-started.md#common-issues).
 
 ### Does Submit Guard send form contents to SynapseWorks?
 No. Submit Guard is local-only, has no SynapseWorks backend, and does not send form contents to SynapseWorks.

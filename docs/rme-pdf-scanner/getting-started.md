@@ -1,7 +1,6 @@
 ---
 description: >-
-  Install RME: Private PDF Scanner on Android and complete a first scan,
-  on-device OCR, export, or portable backup.
+  Install RME 1.8.0, make a first scan, save a library copy, export a searchable PDF or recover a deleted document.
 ---
 
 # RME: Private PDF Scanner — Getting Started
@@ -23,31 +22,29 @@ Install RME PDF Scanner and complete a first local scan, OCR, or export session.
 
 ## Install from Google Play
 
-Install [RME: Private PDF Scanner from Google Play](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor), then open the app. The current stable version is **1.7.1**.
+Open the [Google Play listing](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor) to install RME or update an existing Play installation. This guide describes **1.8.0 (23)**. Check the installed version if your menus differ.
 
 The Android application ID remains `org.synapseworks.pageharbor`; it identifies the existing app listing despite the new public name.
 
 ## GitHub and local development
 
-For source code, contributions, or a manual installation, use [lucianRME/rme-pdf-scanner](https://github.com/lucianRME/rme-pdf-scanner) and follow its README and [build/signing guidance](https://github.com/lucianRME/rme-pdf-scanner/blob/main/docs/RELEASE_SIGNING.md). The latest stable APK is also available from [GitHub Releases](https://github.com/lucianRME/rme-pdf-scanner/releases/latest).
+For a standalone installation, download the signed APK from the [1.8.0 GitHub release](https://github.com/lucianRME/rme-pdf-scanner/releases/tag/v1.8.0) or the [SourceForge mirror](https://sourceforge.net/projects/rme-pdf-scanner/). Developers can use the [source and build guidance](https://github.com/lucianRME/rme-pdf-scanner/tree/v1.8.0).
 
 Google Play and GitHub APKs use different signing certificates, so Android cannot install one channel over the other as an update. Before changing channels, create a portable RME backup and confirm that you can access it; Android may require uninstalling the existing app, which removes its app-private library.
 
 ## Steps
 
-1. Open RME PDF Scanner and choose **Scan** or **Import**.
-2. Capture up to 20 pages in the ML Kit scanner flow, or select supported PDF, JPEG, PNG, or WebP files through Android's system picker.
-3. Review the pages. Add, reorder, rotate, remove, or enhance them as needed.
-4. Choose **Save to RME** to keep the document in the private on-device library, or continue directly to OCR, PDF, JPEG, text, or sharing actions.
-5. For PDF or JPEG export, choose a destination in Android's system file picker. For sharing, select a receiving app in the Android Sharesheet.
-6. For OCR text, review the result before using **Copy Text**. Copy only when you intend to place the selected text on the Android clipboard.
-7. Use the library to rename, sort, search, move into folders, reopen, edit, or delete saved documents.
+1. Tap **Scan**, choose **Document** and allow camera access when prompted. For a photo you already have, choose **Import** and select it in the Android picker.
+2. Photograph the page. In review, use **Crop & straighten** if needed. Check that all four corners and the last line of text are inside the crop.
+3. Choose **Save to RME** to keep an editable private library copy. When you reopen and edit it, choose **Save changes**.
+4. For a file you can open outside RME, choose **Export PDF** and pick a filename and destination. If the recipient needs to search or select words, run OCR, review the text and choose the searchable PDF output.
+5. Reopen the saved file in your PDF reader. If you also saved to RME, you can reopen the library document to make further edits.
 
 ## OCR and searchable PDFs
 
 RME PDF Scanner's bundled Latin-script OCR runs on the device. Optional Chinese, Japanese, Korean, and Devanagari models are delivered through Google Play services, then recognition runs on-device after the selected model is available. You can review and correct text, re-run OCR for one page or a whole document, batch-process documents, search recognized text across the library, and jump to a matching page.
 
-Recognized text remains active-session data unless you explicitly save the document to RME or copy the text. When saved after recognition, OCR text is stored locally to support library search. Searchable PDFs are generated locally before you choose a destination through SAF.
+Tap a passage to compare it with the scan. Check table rows, quantities and similar characters such as O and 0 before exporting. Spelling suggestions are reviewed offline. Save the document to RME to retain recognized text for library search. **Copy Text** puts the selected text on Android’s clipboard.
 
 ## Back up or move a library
 
@@ -58,7 +55,8 @@ Use RME's backup action to create a portable library backup, optionally protecte
 - For installation, use the Google Play or latest GitHub Release link above and check that your device meets the Android requirement. Include the installation channel and build type when requesting support.
 - A saved or shared file is handled by the destination provider or receiving app after you choose it.
 - Clipboard handling after **Copy Text** is controlled by Android and other apps on the device.
-- Deleting a saved document permanently removes RME's private copy. Version 1.7.1 improves recovery and cleanup if deletion is interrupted.
+- If 1.7.2 refused an ordinary camera photo with “A selected file is too large to import safely,” update to 1.8.0 through your installation channel and select the original again. The repair was verified with 13 MP and 48 MP photos. Files exceeding the import limits can still be refused. See the [photo import report](https://github.com/lucianRME/rme-pdf-scanner/issues/6).
+- If a document disappears after deletion, open **Recycle bin** and restore it. Restore it before creating a new backup if you want it included.
 
 ## Related pages
 

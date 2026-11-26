@@ -36,7 +36,7 @@ Define a consistent path for triage, escalation, and resolution across SynapseWo
 ### RME PDF Scanner
 - Android version and device model
 - RME PDF Scanner version and build type
-- Installation channel: Google Play, GitHub Release, or development build
+- Installation channel (Google Play, GitHub, SourceForge or development build). For translation issues, include the device model, Android version and language pair. For an image import refusal, include the dimensions and file size if known. Keep the original photo private.
 - Whether the issue occurred during scanning, import, library save/search/delete, OCR, a document tool, export/share, backup, or restore
 - Redacted error text and safe reproduction steps
 

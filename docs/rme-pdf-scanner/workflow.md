@@ -1,14 +1,13 @@
 ---
 description: >-
-  Scan, import, organize, process, and export documents locally with
-  RME: Private PDF Scanner, including searchable PDFs and Share-Safe copies.
+  Choose a capture mode, review OCR, fill forms, translate text and export PDFs or supported Office files in RME 1.8.0.
 ---
 
 # RME: Private PDF Scanner — Scanning and Export Workflow
 
 ## Purpose
 
-Describe how RME PDF Scanner captures, imports, organizes, processes, saves, and shares documents in version 1.7.1.
+Describe how RME PDF Scanner captures, imports, organizes, processes, saves, and shares documents in version 1.8.0.
 
 ## Who it is for
 
@@ -23,38 +22,48 @@ Describe how RME PDF Scanner captures, imports, organizes, processes, saves, and
 
 ## Steps
 
-1. Start a scan and capture up to 20 pages with Google ML Kit Document Scanner, or import supported PDFs and images through Android's system picker or sharing flow.
-2. Review the pages and add, reorder, rotate, remove, or enhance them as needed.
-3. Choose **Save to RME** to keep a private local-library copy, or continue without saving to the library.
-4. Run OCR when needed, review or correct its output, and choose a normal PDF, searchable PDF, JPEG page export, recognized text, or a document tool.
-5. Let RME PDF Scanner prepare the chosen result locally on the device.
-6. Choose a destination through Android SAF, or use the Android Sharesheet to send the result to a receiving app.
-7. Confirm the file in the destination or receiving app, which then handles it under its own policies.
+1. Tap **Scan** and select a mode. Use **Document** for one page, **Batch** for successive captures, **Book** for a spread or the ID mode for front and back. To start from another app, share a supported image to RME or select it through **Import**.
+2. Review the preview before committing edits. Adjust the four corners in **Crop & straighten** or use **Shadow & glare** if uneven lighting obscures the page. For a book, check the gutter and reading order, then choose **Use both pages** or **Keep spread**. For an existing spread, use **Edit → Book split**.
+3. For text, run OCR and tap a passage to compare it with the page. Correct errors before copying text or making a searchable PDF. For a spreadsheet, review the table grid and cell values before export.
+4. Choose **Save to RME** to keep an editable library document. To deliver a separate file, choose the output below and select its destination or receiving app.
 
 ## Output handling
 
 | Output | Local processing | User-controlled exit |
 | --- | --- | --- |
-| Normal PDF | Prepared on the device | Saved through Android SAF |
-| JPEG page | Prepared on the device | Saved through Android SAF |
+| Normal PDF | Prepared on the device | Save with the Android file picker |
+| JPEG page | Prepared on the device | Save with the Android file picker |
 | Recognized text | On-device OCR in the active session; optionally retained in a saved library document | Copied to the Android clipboard through **Copy Text** |
-| Searchable PDF | Generated locally with an OCR text layer | Saved through Android SAF |
-| Share-Safe copy | Redaction, watermarking, optional size targeting, and final preview performed locally | Saved through Android SAF or sent to a user-selected share target |
-| Fit Upload Limit copy | Readability-aware processing with preservation of documents that already fit | Saved through Android SAF |
-| Two-sided card copy | Front and back placed on one A4 or Letter page after zoom/pan review | Saved through Android SAF |
+| Searchable PDF | Generated locally with an OCR text layer | Save with the Android file picker |
+| Share-Safe copy | Redaction, watermarking, optional size targeting, and final preview performed locally | Save with the Android file picker or sent to a user-selected share target |
+| Fit Upload Limit copy | Readability-aware processing with preservation of documents that already fit | Save with the Android file picker |
+| Two-sided card copy | Front and back placed on one A4 or Letter page after zoom/pan review | Save with the Android file picker |
+| Editable Word document | Export a supported page layout to DOCX and review the result in your word processor | Save a separate .docx |
+| Table or receipt | Correct a table grid before CSV export, or review the receipt or table for an Excel report | Save a separate .csv or .xlsx |
+| Presentation | Create slides from page images or supported reviewed text, image and shape objects | Save a separate .pptx |
+| Filled PDF form | Fill supported AcroForm fields, review them and keep the source for future use | Save a separate editable PDF |
+| Password-protected PDF | From document preview, choose **More → Password-protected PDF**, enter and confirm an opening password, then prepare the encrypted copy | Save or share the encrypted PDF and send the password separately |
 | Shared document | Prepared locally | Sent only after the user selects a target in Android Sharesheet |
+
+Office export supports the layouts described above. Importing a Word, Excel or PowerPoint file to convert it to PDF is unavailable in 1.8.0.
+
+## Translate recognized text
+
+On a supported 64-bit ARM device running Android 15 or later, open **More → Offline languages**. In the Play edition, choose a language, review the download size and confirm. In the standalone APK, use the advanced local import with a compatible language pack. The standalone APK contains the runtime for supported devices and ships without models.
+
+French, German, Italian, Spanish, Japanese, Korean, Chinese, Hindi, Marathi and Nepali share one download for translation from English. Romanian supports English to Romanian. Irish supports both directions with English. Open the document’s recognized text, choose **Translate text**, review and edit the result, then save or share a TXT file or a searchable, reflowed PDF. The translated PDF uses a new layout.
 
 ## Library and document tools
 
 The app-private library can retain document pages, thumbnails, titles, timestamps, page order and edits, folder assignments, and optional saved OCR text. You can reopen and edit a saved document, use folders and subfolders, sort the library, search titles or recognized text, and jump to matching pages.
 
-Version 1.7.0 adds Share-Safe copies, Fit Upload Limit, two-sided card copy, and improved migration from standard PDFs and images exported by other scanner apps. Share-Safe creates a separate output, applies destructive blackout redaction and optional purpose/date watermarking, and leaves the original unchanged. Fit Upload Limit is best effort because readability takes priority over reaching every arbitrary size.
+Share-Safe creates a separate copy with destructive blackout redaction and optional watermarking. Use it when the recipient must not recover the covered content. Drawing over text or using visual text replacement can leave the underlying content extractable. Fit Upload Limit prioritizes readability and may exceed a very small target.
 
-RME can also merge documents and split or extract pages. The interactive scanner retains its 20-page limit, while migration, import, backup, and restore can preserve longer documents without silently truncating them.
+RME can also merge documents and split or extract pages. The optional **Tools → Google auto scan** session has a 20-page limit, while migration, import, backup, and restore can preserve longer documents without silently truncating them.
 
 ## Storage and sharing boundaries
 
-RME PDF Scanner does not provide cloud storage or a proprietary document backend. Its persistent library is local and app-private. SAF lets the user choose an export or backup destination, which may be device storage or an installed external provider. RME PDF Scanner does not receive that provider's account credentials or control its retention practices.
+RME PDF Scanner does not provide cloud storage or a proprietary document backend. Its persistent library is local and app-private. The Android file picker lets the user choose an export or backup destination, which may be device storage or an installed external provider. RME PDF Scanner does not receive that provider's account credentials or control its retention practices.
 
 Temporary app-private files may be created for importing, processing, or sharing. External viewers, storage providers, and share targets apply their own terms and privacy policies once a user selects them. RME's private library and database are excluded from Android automatic backup and device transfer; portable backup and restore occur only when the user explicitly starts them.
 
@@ -62,7 +71,7 @@ Temporary app-private files may be created for importing, processing, or sharing
 
 - The final filename and destination are controlled by the system picker or selected provider.
 - Changing from the Google Play build to a GitHub APK, or back, may require uninstalling the current app because the channels use different signing certificates. Create and verify a portable backup first.
-- Deleting a saved document permanently removes RME's private copies and database records, not the external source originally imported. Version 1.7.1 improves recovery after interrupted deletion and safely cleans identifiable leftovers from earlier failures.
+- A deleted library document can be restored from **Recycle bin** until permanently removed. The imported original and previously exported copies remain wherever you saved them.
 
 ## Related pages
 

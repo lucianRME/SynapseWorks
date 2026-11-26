@@ -1,7 +1,6 @@
 ---
 description: >-
-  RME: Private PDF Scanner for Android: availability, local document management,
-  on-device OCR, searchable PDFs, and privacy boundaries.
+  RME 1.8.0 for Android: supported scans, library recovery, PDF tools, Office exports and offline translation.
 ---
 
 # RME: Private PDF Scanner
@@ -23,12 +22,12 @@ Explain what RME PDF Scanner does, its current availability, and its privacy-fir
 ## Prerequisites
 
 - Android 8 (API 26) or later
-- RME PDF Scanner installed from Google Play, or a developer build from the open-source repository
+- RME installed from Google Play, GitHub Releases, or the SourceForge mirror
 - Non-sensitive sample documents for testing
 
 ## Current availability
 
-RME: Private PDF Scanner is publicly available on [Google Play](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor). The current stable version is **1.7.1**. Version 1.7.1 includes the major 1.7.0 feature set and improves deletion and cleanup reliability for saved documents.
+These guides cover **1.8.0 (version code 23)**. If you installed RME from [Google Play](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor), update there when your account is offered the release. The [signed standalone APK and release notes](https://github.com/lucianRME/rme-pdf-scanner/releases/tag/v1.8.0) are available for Android 8 and later. See [Getting started](getting-started.md) before switching channels.
 
 ## Product page
 
@@ -36,25 +35,21 @@ Website: [RME PDF Scanner](https://synapseworks.org/rme-pdf-scanner/)
 
 ## Capability summary
 
-- Scan up to 20 pages in one interactive scanner session with Google ML Kit Document Scanner
-- Import PDF, JPEG, PNG, and WebP files through Android's system picker, or receive supported files through Android sharing
-- Save documents in an app-private local library with folders, subfolders, thumbnails, titles, sorting, and title or recognized-text search
-- Run bundled Latin-script OCR or optional Chinese, Japanese, Korean, and Devanagari OCR delivered through Google Play services; review, correct, re-run, and batch-process recognized text on the device
-- Create normal or searchable PDFs, export JPEG pages or recognized text, and save or share through Android system flows
-- Merge documents, split or extract pages, and fit documents to common or custom upload-size targets
-- Create Share-Safe copies with destructive blackout redaction, purpose/date watermarking, an optional file-size target, and final preview
-- Place the front and back of an ID or card on one A4 or Letter page with zoom and pan review
-- Import standard user-exported PDFs and images from other scanner apps without accessing their private storage, databases, accounts, or cloud services
-- Create and restore portable library backups, with optional password protection
-- Optionally require Android device authentication when opening RME
+- Capture a document or batch, split an open book into two pages, or place both sides of an ID on one A4 or Letter page. Review the crop, perspective and shadows before saving.
+- Import PDF, JPEG, PNG or WebP through the Android picker, or share a supported file from another app. RME can read standard exports from another scanner without accessing its library.
+- Run OCR on-device, compare a passage with the scan, review spelling and search saved pages. Supported devices can also translate recognized text offline after a language pack is installed.
+- Organize documents with folders, tags and favorites. Merge documents, split or extract pages, undo edits, or restore a deleted document from the Recycle bin.
+- Fill compatible PDF forms, annotate pages, place a handwritten signature or prepare a password-protected copy. Share-Safe can permanently black out selected content in a separate output.
+- Export PDF, JPEG or text. Supported workflows also produce editable Word documents, Excel reports, CSV tables and PowerPoint slides. Fit Upload Limit prepares a copy for a target size.
+- Create a portable library backup with optional password protection, or require Android device authentication when opening RME.
 
-RME PDF Scanner requires no account and has no ads, RME-operated analytics or tracking, or proprietary document-processing backend. Saved documents and optional OCR text can remain in its app-private local library. Its [open-source code](https://github.com/lucianRME/rme-pdf-scanner) is available under the Apache License 2.0. Google ML Kit has separate resource-delivery and technical-diagnostic disclosures; see [Privacy and support](privacy-and-support.md).
+RME processes document content on-device and requires no RME account. For Google component downloads, SDK diagnostics and user-selected destinations, see [Privacy and support](privacy-and-support.md).
 
 ## Common issues
 
-- The interactive ML Kit scanner is limited to 20 pages per session. Import, migration, backup, and restore can preserve longer documents.
+- The optional **Tools → Google auto scan** flow is limited to 20 pages per session. Import, migration, backup, and restore can preserve longer documents.
 - A size target is a best effort: RME preserves readability and may not reach every arbitrary limit.
-- Deleting a saved document is permanent; version 1.7.1 improves recovery when cleanup is interrupted but does not add a trash or restore layer.
+- Deleted documents stay in the Recycle bin until restored or permanently deleted. New portable backups exclude them.
 
 ## Related pages
 

@@ -13,6 +13,15 @@ Provide a standard format for documenting functional changes, fixes, and operati
 - Confirmed change scope and deployment date
 - Validation evidence (test notes, dry-run output, extension test result, or production observation)
 
+## 2026-11-26 - RME PDF Scanner 1.8.0
+
+- Capture a batch, split a book spread or scan both sides of an ID. Review page corners, perspective and shadows before export.
+- Compare recognized passages with the scan, check table row order and review spelling offline. Supported devices can translate recognized English text with installed language packs, including Irish.
+- Export supported content to DOCX, XLSX, CSV and PPTX. Fill compatible PDF forms, annotate pages, place handwritten signatures and create password-protected PDF copies.
+- Recover deleted library documents from the Recycle bin. New backups omit bin items.
+- Fixed a 1.7.2 import refusal affecting ordinary high-resolution photos. Verified examples include 13 MP and 48 MP images.
+- RME’s camera modes request permission when selected. Android file import remains available without camera permission. See [Privacy and support](../rme-pdf-scanner/privacy-and-support.md) and the [signed 1.8.0 release](https://github.com/lucianRME/rme-pdf-scanner/releases/tag/v1.8.0).
+
 ## 2026-10-14 - RME PDF Scanner 1.7.1
 
 ### Fixed
