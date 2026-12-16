@@ -45,17 +45,26 @@ No. Jira credentials are not stored by SynapseWorks Jira apps.
 No. Submit Guard is a Chrome extension for browser workflows.
 
 ### Is RME PDF Scanner publicly available on Google Play?
-Yes. Use the [Google Play listing](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor) to update a Play installation. The [1.8.0 standalone APK](https://github.com/lucianRME/rme-pdf-scanner/releases/tag/v1.8.0) is also available. Play and standalone editions use different signing certificates. See [Getting started](../rme-pdf-scanner/getting-started.md) before switching.
+Yes. Use the [Google Play listing](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor) to update a Play installation. The [1.9.0 standalone APK](https://github.com/lucianRME/rme-pdf-scanner/releases/tag/v1.9.0) is also available. Play and standalone editions use different signing certificates. See [Getting started](../rme-pdf-scanner/getting-started.md) before switching.
 
 ### Does RME PDF Scanner upload documents to SynapseWorks?
 No. Scanning, OCR and supported translation run on the device. **Save to RME** keeps a private library copy. You choose whether to export, share or copy content to the clipboard. See [Privacy and support](../rme-pdf-scanner/privacy-and-support.md) for Google resource downloads, SDK diagnostics and handling by receiving apps.
+
+### Can I resume an interrupted scan?
+If **More → Recover unfinished scans** was enabled, reopen RME and tap **Resume** to load the last completed draft. [Draft recovery](../rme-pdf-scanner/getting-started.md#resume-an-unfinished-scan) is optional and saves one draft on the device.
+
+### Can I hide only some occurrences of a name?
+Yes. Use [Search and redact](../rme-pdf-scanner/workflow.md#search-and-redact), select individual matches and review every page. OCR can miss words. Share the new image-only PDF. The original still includes the name.
+
+### Why are PDFs appearing in Downloads while delivery is paused?
+Automatic phone copies and computer delivery have separate controls. Use **Stop creating phone copies** in Scanner to stop new copies. [Review delivery and existing files separately](../rme-pdf-scanner/privacy-and-support.md#automatic-filing-and-computer-delivery).
 
 ### Can I move my RME library to another installation or phone?
 Yes. Restore any items you want to keep from the **Recycle bin** first. Create a portable backup, optionally protect it with a password, and verify that you can access the file before uninstalling RME or switching installation channels.
 
 ### Why did 1.7.2 refuse my camera photo?
 
-Version 1.7.2 could reject ordinary high-resolution photos before preparing a smaller working image. Update to 1.8.0 and retry the original through **Import**. The fix was verified with 13 MP and 48 MP photos. Safety limits still apply. See [photo import troubleshooting](../rme-pdf-scanner/getting-started.md#common-issues).
+Version 1.7.2 could reject ordinary high-resolution photos before preparing a smaller working image. Install the latest update and retry the original through **Import**. The fix was verified with 13 MP and 48 MP photos. Safety limits still apply. See [photo import troubleshooting](../rme-pdf-scanner/getting-started.md#common-issues).
 
 ### Does Submit Guard send form contents to SynapseWorks?
 No. Submit Guard is local-only, has no SynapseWorks backend, and does not send form contents to SynapseWorks.

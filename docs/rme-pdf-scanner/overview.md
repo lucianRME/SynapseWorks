@@ -1,11 +1,11 @@
 ---
 description: >-
-  RME 1.8.0 for Android: supported scans, library recovery, PDF tools, Office exports and offline translation.
+  RME 1.9.0 for Android: supported scans, library recovery, PDF tools, Office exports and offline translation.
 ---
 
 # RME: Private PDF Scanner
 
-RME: Private PDF Scanner is a privacy-first, local-first Android document scanner with a private document library, multilingual on-device OCR, searchable PDFs, safer-sharing tools, portable backup, and user-controlled export.
+Scan a receipt, a book or a stack of pages on Android. RME recognizes text on your device so you can find a passage, export a searchable PDF or hide selected details in a separate copy.
 
 > RME: Private PDF Scanner was previously known as PageHarbor and RME: PDF & Document Scanner. Its Android application ID remains unchanged for compatibility.
 
@@ -27,11 +27,17 @@ Explain what RME PDF Scanner does, its current availability, and its privacy-fir
 
 ## Current availability
 
-These guides cover **1.8.0 (version code 23)**. If you installed RME from [Google Play](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor), update there when your account is offered the release. The [signed standalone APK and release notes](https://github.com/lucianRME/rme-pdf-scanner/releases/tag/v1.8.0) are available for Android 8 and later. See [Getting started](getting-started.md) before switching channels.
+These guides cover **1.9.0 (version code 24)**. If you installed RME from [Google Play](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor), update there when your account is offered the release. The [signed standalone APK and release notes](https://github.com/lucianRME/rme-pdf-scanner/releases/tag/v1.9.0) are available for Android 8 and later. See [Getting started](getting-started.md) before switching channels.
 
-## Product page
+## New in 1.9.0
 
-Website: [RME PDF Scanner](https://synapseworks.org/rme-pdf-scanner/)
+- Start a document, receipt or ID scan from a launcher shortcut or the **RME Scan** widget. [Optional draft recovery](getting-started.md#resume-an-unfinished-scan) lets you pick up an interrupted scan.
+- Rotate pages directly in the editor. Save your changes to the library or export a separate PDF.
+- [Search and redact](workflow.md#search-and-redact) lets you choose which occurrences of a word to cover. Preview the image-only PDF before sharing.
+- Jump to matching passages, find related documents, set reminders and assemble pages into a PDF packet.
+- [Automatic filing](privacy-and-support.md#automatic-filing-and-computer-delivery) can save an additional phone copy outside app lock. It is off by default. Computer delivery requires separate approval in RME Sync.
+
+[Visit the product page](https://synapseworks.org/rme-pdf-scanner/)
 
 ## Capability summary
 

@@ -84,7 +84,7 @@ Submit Guard is a Chrome extension. It is not a Jira app and does not run on Atl
   - Form contents are not stored by the extension
 
 ### Android Apps
-The controls below describe RME: Private PDF Scanner 1.8.0 for Android. The app is available on [Google Play](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor).
+The controls below describe RME: Private PDF Scanner 1.9.0 for Android. The app is available on [Google Play](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor).
 
 ### RME PDF Scanner
 - Data processed locally:
@@ -92,9 +92,10 @@ The controls below describe RME: Private PDF Scanner 1.8.0 for Android. The app 
 - Storage and export:
   - Saved documents, thumbnails, metadata, folders and recognized text remain in the private library. Deletion moves a document to the Recycle bin, where it can be restored or permanently removed. New portable backups exclude bin items.
   - Temporary app-private processing or share files may be created
-  - Final destinations are selected by the user through Android SAF
-  - Files are shared only after the user selects a target in Android Sharesheet
-  - Android automatic backup and device transfer are disabled; portable backup and restore are user initiated
+  - Optional recovery keeps one private draft, excluded from portable and automatic backups. Saving to the library, discarding the draft or disabling recovery removes it.
+  - Users choose export destinations in Android and share targets through the Sharesheet. **Send to computer** grants temporary read access to a prepared PDF in a verified RME Sync installation.
+  - [Automatic filing](../rme-pdf-scanner/privacy-and-support.md#automatic-filing-and-computer-delivery) is off by default. After approval, new camera-only scans saved to RME also produce PDFs outside app lock in a chosen Downloads subfolder. Pausing computer delivery in RME Sync leaves phone copies enabled.
+  - Android automatic backup and device transfer are disabled. Portable backup and restore are user initiated
 - Runtime notes:
   - No RME PDF Scanner account, ads, analytics, tracking, proprietary backend, or cloud storage
   - RME declares neither `INTERNET` nor `ACCESS_NETWORK_STATE`. Its own capture modes request camera access when used. Users can also import a file or choose the optional Google scanner, which manages its own controls.

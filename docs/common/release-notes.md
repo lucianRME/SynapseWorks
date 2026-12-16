@@ -13,6 +13,16 @@ Provide a standard format for documenting functional changes, fixes, and operati
 - Confirmed change scope and deployment date
 - Validation evidence (test notes, dry-run output, extension test result, or production observation)
 
+## 2026-12-16 - RME PDF Scanner 1.9.0
+
+- Start a document, receipt or ID scan from a launcher shortcut or the resizable **RME Scan** widget. [Recover unfinished scans](../rme-pdf-scanner/getting-started.md#resume-an-unfinished-scan) can keep one local draft when enabled.
+- [Search and redact](../rme-pdf-scanner/workflow.md#search-and-redact) lets you select individual matches and add manual blackouts. Review every page of the separate image-only PDF. OCR can miss details.
+- Rotate pages directly, navigate matching passages, set reminders and assemble PDF packets. The editor distinguishes saving library changes from exporting a copy.
+- [Optional automatic filing](../rme-pdf-scanner/privacy-and-support.md#automatic-filing-and-computer-delivery) creates phone copies outside app lock. Computer delivery has separate controls in RME Sync.
+- Improved redaction on rotated pages, Office previews, large-text layouts and memory use during translation.
+
+[Update on Google Play](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor) or use the [signed standalone release](https://github.com/lucianRME/rme-pdf-scanner/releases/tag/v1.9.0). Stay with your current channel to preserve your library.
+
 ## 2026-11-26 - RME PDF Scanner 1.8.0
 
 - Capture a batch, split a book spread or scan both sides of an ID. Review page corners, perspective and shadows before export.
