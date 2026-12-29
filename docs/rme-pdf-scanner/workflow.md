@@ -1,13 +1,13 @@
 ---
 description: >-
-  Scan, edit, search and redact documents, then export PDFs or Office files in RME 1.9.0.
+  Scan, edit, search and redact documents, then export PDFs or Office files in RME 1.9.2.
 ---
 
 # RME: Private PDF Scanner — Scanning and Export Workflow
 
 ## Purpose
 
-Describe how RME PDF Scanner captures, imports, organizes, processes, saves, and shares documents in version 1.9.0.
+Describe how RME PDF Scanner captures, imports, organizes, processes, saves, and shares documents in version 1.9.2.
 
 ## Who it is for
 
@@ -65,7 +65,7 @@ Computer delivery requires separate approval in RME Sync. Pausing delivery leave
 | Password-protected PDF | From document preview, choose **More → Password-protected PDF**, enter and confirm an opening password, then prepare the encrypted copy | Save or share the encrypted PDF and send the password separately |
 | Shared document | Prepared locally | Sent only after the user selects a target in Android Sharesheet |
 
-Office export supports the layouts described above. Importing a Word, Excel or PowerPoint file to convert it to PDF is unavailable in 1.9.0.
+Office export supports the layouts described above. Importing a Word, Excel or PowerPoint file to convert it to PDF is unavailable in 1.9.2.
 
 ## Translate recognized text
 

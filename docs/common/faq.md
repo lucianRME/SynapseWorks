@@ -45,7 +45,7 @@ No. Jira credentials are not stored by SynapseWorks Jira apps.
 No. Submit Guard is a Chrome extension for browser workflows.
 
 ### Is RME PDF Scanner publicly available on Google Play?
-Yes. Use the [Google Play listing](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor) to update a Play installation. The [1.9.0 standalone APK](https://github.com/lucianRME/rme-pdf-scanner/releases/tag/v1.9.0) is also available. Play and standalone editions use different signing certificates. See [Getting started](../rme-pdf-scanner/getting-started.md) before switching.
+Yes. Use the [Google Play listing](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor) to update a Play installation. The [1.9.2 standalone APK](https://github.com/lucianRME/rme-pdf-scanner/releases/tag/v1.9.2) is also available. Play and standalone editions use different signing certificates. See [Getting started](../rme-pdf-scanner/getting-started.md) before switching.
 
 ### Does RME PDF Scanner upload documents to SynapseWorks?
 No. Scanning, OCR and supported translation run on the device. **Save to RME** keeps a private library copy. You choose whether to export, share or copy content to the clipboard. See [Privacy and support](../rme-pdf-scanner/privacy-and-support.md) for Google resource downloads, SDK diagnostics and handling by receiving apps.

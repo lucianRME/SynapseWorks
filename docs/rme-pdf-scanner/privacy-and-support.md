@@ -1,6 +1,6 @@
 ---
 description: >-
-  Where RME 1.9.0 keeps drafts, library scans and extra phone copies, and how to control sharing.
+  Where RME 1.9.2 keeps drafts, library scans and extra phone copies, and how to control sharing.
 ---
 
 # RME: Private PDF Scanner — Privacy and Support

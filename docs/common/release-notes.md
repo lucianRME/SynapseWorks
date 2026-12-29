@@ -13,6 +13,18 @@ Provide a standard format for documenting functional changes, fixes, and operati
 - Confirmed change scope and deployment date
 - Validation evidence (test notes, dry-run output, extension test result, or production observation)
 
+## 2026-12-29 - RME PDF Scanner 1.9.2
+
+The built-in camera preview now fits above or beside the controls and follows a 180° turn. Saving is more reliable after an interruption, and switching pages quickly no longer causes a late preview update to clear the current image.
+
+[Release notes and signed APK](https://github.com/lucianRME/rme-pdf-scanner/releases/tag/v1.9.2)
+
+## 2026-12-21 - RME PDF Scanner 1.9.1
+
+Start a separate scan from Home or Documents. To extend an existing document, open it and choose **Add pages**. You can also read PDFs offline and choose the default PDF export quality in Preferences. Both editions removed in-app donation links.
+
+[1.9.1 release notes](https://github.com/lucianRME/rme-pdf-scanner/releases/tag/v1.9.1)
+
 ## 2026-12-16 - RME PDF Scanner 1.9.0
 
 - Start a document, receipt or ID scan from a launcher shortcut or the resizable **RME Scan** widget. [Recover unfinished scans](../rme-pdf-scanner/getting-started.md#resume-an-unfinished-scan) can keep one local draft when enabled.

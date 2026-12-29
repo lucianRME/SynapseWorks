@@ -1,6 +1,6 @@
 ---
 description: >-
-  Install RME 1.9.0, scan from a widget, resume a draft and save a searchable PDF.
+  Install RME 1.9.2, scan from a widget, resume a draft and save a searchable PDF.
 ---
 
 # RME: Private PDF Scanner — Getting Started
@@ -22,13 +22,13 @@ Install RME PDF Scanner and complete a first local scan, OCR, or export session.
 
 ## Install from Google Play
 
-Open the [Google Play listing](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor) to install RME or update an existing Play installation. This guide describes **1.9.0 (24)**. Check the installed version if your menus differ.
+Open the [Google Play listing](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor) to install RME or update an existing Play installation. This guide describes **1.9.2 (26)**. Check the installed version if your menus differ.
 
 The Android application ID remains `org.synapseworks.pageharbor`. It identifies the existing app listing despite the new public name.
 
 ## GitHub and local development
 
-For a standalone installation, download the signed APK from the [1.9.0 GitHub release](https://github.com/lucianRME/rme-pdf-scanner/releases/tag/v1.9.0) or the [SourceForge mirror](https://sourceforge.net/projects/rme-pdf-scanner/). Developers can use the [source and build guidance](https://github.com/lucianRME/rme-pdf-scanner/tree/v1.9.0).
+For a standalone installation, download the signed APK from the [1.9.2 GitHub release](https://github.com/lucianRME/rme-pdf-scanner/releases/tag/v1.9.2) or the [SourceForge mirror](https://sourceforge.net/projects/rme-pdf-scanner/). Developers can use the [source and build guidance](https://github.com/lucianRME/rme-pdf-scanner/tree/v1.9.2).
 
 Google Play and GitHub APKs use different signing certificates, so Android cannot install one channel over the other as an update. Before changing channels, create a portable RME backup and confirm that you can access it. Android may require uninstalling the existing app, which removes its app-private library.
 

@@ -1,11 +1,11 @@
 ---
 description: >-
-  Start here for RME 1.9.0 on Android. Scan a page, resume a draft or redact a copy.
+  Start here for RME 1.9.2 on Android. Scan a page, resume a draft or redact a copy.
 ---
 
 # RME: Private PDF Scanner
 
-These guides cover **RME 1.9.0 for Android**. Start with a camera photo or an existing file. You can straighten the page, check its recognized text against the scan and export a searchable PDF. For a form, table or book, the workflow guide explains which tool to use and what kind of copy it saves.
+These guides cover **RME 1.9.2 for Android**. Start with a camera photo or an existing file. You can straighten the page, check its recognized text against the scan and export a searchable PDF. For a form, table or book, the workflow guide explains which tool to use and what kind of copy it saves.
 
 ## What would you like to do?
 

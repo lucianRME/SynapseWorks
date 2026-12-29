@@ -84,7 +84,7 @@ Submit Guard is a Chrome extension. It is not a Jira app and does not run on Atl
   - Form contents are not stored by the extension
 
 ### Android Apps
-The controls below describe RME: Private PDF Scanner 1.9.0 for Android. The app is available on [Google Play](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor).
+The controls below describe RME: Private PDF Scanner 1.9.2 for Android. The app is available on [Google Play](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor).
 
 ### RME PDF Scanner
 - Data processed locally:
