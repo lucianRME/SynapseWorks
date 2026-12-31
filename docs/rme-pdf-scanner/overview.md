@@ -31,7 +31,7 @@ These guides cover **1.10.0 (version code 27)**. If you installed RME from [Goog
 
 ## New in 1.10.0
 
-The Google Play update was submitted for review. In the new built-in camera review, save a single page directly into the editable library. Drag a corner or a whole edge with eight controls. Keyboard and screen reader actions are available.
+The Google Play update is available now. In the new built-in camera review, save a single page directly into the editable library. Drag a corner or a whole edge with eight controls. Keyboard and screen reader actions are available.
 
 Auto Enhance protects pale marks. Document Cleanup reduces halos and can process a page faster on multicore phones. OCR follows more rows of prices in order. Review Irish and Romanian receipt totals before export. Some PDFs use less space by reusing identical images and packing eligible JPEG data without additional quality loss.
 

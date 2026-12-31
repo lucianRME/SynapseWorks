@@ -22,7 +22,7 @@ Install RME PDF Scanner and complete a first local scan, OCR, or export session.
 
 ## Install from Google Play
 
-Open the [Google Play listing](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor&referrer=utm_source%3Dgitbook%26utm_medium%3Ddocumentation%26utm_campaign%3Drme_1100) to install RME or update an existing Play installation. This guide describes **1.10.0 (27)**. The Play update was submitted for review. Check the installed version if your menus differ.
+Open the [Google Play listing](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor&referrer=utm_source%3Dgitbook%26utm_medium%3Ddocumentation%26utm_campaign%3Drme_1100) to install RME or update an existing Play installation. This guide describes **1.10.0 (27)**. The Play update is available now. Check the installed version if your menus differ.
 
 The Android application ID remains `org.synapseworks.pageharbor`. It identifies the existing app listing despite the new public name.
 

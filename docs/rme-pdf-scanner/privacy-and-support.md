@@ -84,7 +84,7 @@ Source: [RME PDF Scanner Android repository](https://github.com/lucianRME/rme-pd
 
 - Android or an external provider may retain a saved, shared, or copied item under its own controls.
 - The lack of `INTERNET` and `ACCESS_NETWORK_STATE` permissions in RME does not change the separate resource-delivery and diagnostic disclosures for Google ML Kit and Google Play services.
-- The 1.10.0 update was submitted for review on [Google Play](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor&referrer=utm_source%3Dgitbook%26utm_medium%3Ddocumentation%26utm_campaign%3Drme_1100). See [Getting started](getting-started.md) for installation and separate developer-build guidance.
+- The 1.10.0 update is available on [Google Play](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor&referrer=utm_source%3Dgitbook%26utm_medium%3Ddocumentation%26utm_campaign%3Drme_1100). See [Getting started](getting-started.md) for installation and separate developer-build guidance.
 
 ## Related pages
 
