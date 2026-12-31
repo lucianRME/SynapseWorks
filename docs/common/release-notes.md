@@ -13,6 +13,12 @@ Provide a standard format for documenting functional changes, fixes, and operati
 - Confirmed change scope and deployment date
 - Validation evidence (test notes, dry-run output, extension test result, or production observation)
 
+## 2026-12-30 - RME PDF Scanner 1.10.0
+
+Save an original from single-page review, adjust all four sides as well as corners and check receipt details in English or Romanian. Eligible PDF exports can use less space without another lossy conversion.
+
+[Release notes and signed APK](https://github.com/lucianRME/rme-pdf-scanner/releases/tag/v1.10.0) · [Examples and measurements](https://synapseworks.org/rme-pdf-scanner/performance/). Google Play review is separate. Use the same distribution as your existing installation.
+
 ## 2026-12-29 - RME PDF Scanner 1.9.2
 
 The built-in camera preview now fits above or beside the controls and follows a 180° turn. Saving is more reliable after an interruption, and switching pages quickly no longer causes a late preview update to clear the current image.

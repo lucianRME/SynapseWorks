@@ -1,6 +1,6 @@
 ---
 description: >-
-  Install RME 1.9.2, scan from a widget, resume a draft and save a searchable PDF.
+  Install RME 1.10.0, scan from a widget, resume a draft and save a searchable PDF.
 ---
 
 # RME: Private PDF Scanner — Getting Started
@@ -22,13 +22,13 @@ Install RME PDF Scanner and complete a first local scan, OCR, or export session.
 
 ## Install from Google Play
 
-Open the [Google Play listing](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor) to install RME or update an existing Play installation. This guide describes **1.9.2 (26)**. Check the installed version if your menus differ.
+Open the [Google Play listing](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor&referrer=utm_source%3Dgitbook%26utm_medium%3Ddocumentation%26utm_campaign%3Drme_1100) to install RME or update an existing Play installation. This guide describes **1.10.0 (27)**. The Play update was submitted for review. Check the installed version if your menus differ.
 
 The Android application ID remains `org.synapseworks.pageharbor`. It identifies the existing app listing despite the new public name.
 
 ## GitHub and local development
 
-For a standalone installation, download the signed APK from the [1.9.2 GitHub release](https://github.com/lucianRME/rme-pdf-scanner/releases/tag/v1.9.2) or the [SourceForge mirror](https://sourceforge.net/projects/rme-pdf-scanner/). Developers can use the [source and build guidance](https://github.com/lucianRME/rme-pdf-scanner/tree/v1.9.2).
+For a standalone installation, download the signed APK from the [1.10.0 GitHub release](https://github.com/lucianRME/rme-pdf-scanner/releases/tag/v1.10.0) or the [SourceForge mirror](https://sourceforge.net/projects/rme-pdf-scanner/). Developers can use the [source and build guidance](https://github.com/lucianRME/rme-pdf-scanner/tree/v1.10.0).
 
 Google Play and GitHub APKs use different signing certificates, so Android cannot install one channel over the other as an update. Before changing channels, create a portable RME backup and confirm that you can access it. Android may require uninstalling the existing app, which removes its app-private library.
 
@@ -45,8 +45,8 @@ Choose **Save to RME** to keep the document in your library. Saving there, choos
 ## Your first scan
 
 1. Tap **Scan**, choose **Document** and allow camera access when prompted. For a photo you already have, choose **Import** and select it in the Android picker.
-2. Photograph the page. In review, use **Crop & straighten** if needed. Check that all four corners and the last line of text are inside the crop.
-3. Choose **Save to RME** to keep an editable private library copy. When you reopen and edit it, choose **Save changes**.
+2. Photograph the page. For a single page, choose **Save to RME** directly from review and confirm the name. To adjust the page first, choose **Review corners**. Check that all four corners and the last line of text are inside the crop.
+3. If you edited the page first, choose **Save to RME** to keep an editable private library copy. When you reopen and edit it, choose **Save changes**.
 4. For a file you can open outside RME, choose **Export PDF** and pick a filename and destination. If the recipient needs to search or select words, run OCR, review the text and choose the searchable PDF output.
 5. Reopen the saved file in your PDF reader. If you also saved to RME, you can reopen the library document to make further edits.
 

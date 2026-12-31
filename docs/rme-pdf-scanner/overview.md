@@ -1,6 +1,6 @@
 ---
 description: >-
-  RME 1.9.2 for Android: supported scans, library recovery, PDF tools, Office exports and offline translation.
+  RME 1.10.0 for Android: supported scans, library recovery, PDF tools, Office exports and offline translation.
 ---
 
 # RME: Private PDF Scanner
@@ -27,7 +27,15 @@ Explain what RME PDF Scanner does, its current availability, and its privacy-fir
 
 ## Current availability
 
-These guides cover **1.9.2 (version code 26)**. If you installed RME from [Google Play](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor), update there when your account is offered the release. The [signed standalone APK and release notes](https://github.com/lucianRME/rme-pdf-scanner/releases/tag/v1.9.2) are available for Android 8 and later. See [Getting started](getting-started.md) before switching channels.
+These guides cover **1.10.0 (version code 27)**. If you installed RME from [Google Play](https://play.google.com/store/apps/details?id=org.synapseworks.pageharbor&referrer=utm_source%3Dgitbook%26utm_medium%3Ddocumentation%26utm_campaign%3Drme_1100), update there when your account is offered the release. The [signed standalone APK and release notes](https://github.com/lucianRME/rme-pdf-scanner/releases/tag/v1.10.0) are available for Android 8 and later. See [Getting started](getting-started.md) before switching channels.
+
+## New in 1.10.0
+
+The Google Play update was submitted for review. In the new built-in camera review, save a single page directly into the editable library. Drag a corner or a whole edge with eight controls. Keyboard and screen reader actions are available.
+
+Auto Enhance protects pale marks. Document Cleanup reduces halos and can process a page faster on multicore phones. OCR follows more rows of prices in order. Review Irish and Romanian receipt totals before export. Some PDFs use less space by reusing identical images and packing eligible JPEG data without additional quality loss.
+
+[Compare original and processed pages](https://synapseworks.org/rme-pdf-scanner/?utm_source=gitbook&utm_medium=documentation&utm_campaign=rme_1100#difference) · [See the measured results and limits](https://synapseworks.org/rme-pdf-scanner/performance/)
 
 ## New in 1.9.2
 

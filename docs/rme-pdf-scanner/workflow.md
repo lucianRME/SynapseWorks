@@ -1,13 +1,13 @@
 ---
 description: >-
-  Scan, edit, search and redact documents, then export PDFs or Office files in RME 1.9.2.
+  Scan, edit, search and redact documents, then export PDFs or Office files in RME 1.10.0.
 ---
 
 # RME: Private PDF Scanner — Scanning and Export Workflow
 
 ## Purpose
 
-Describe how RME PDF Scanner captures, imports, organizes, processes, saves, and shares documents in version 1.9.2.
+Describe how RME PDF Scanner captures, imports, organizes, processes, saves, and shares documents in version 1.10.0.
 
 ## Who it is for
 
@@ -23,7 +23,7 @@ Describe how RME PDF Scanner captures, imports, organizes, processes, saves, and
 ## Steps
 
 1. Tap **Scan** and select a mode. Use **Document** for one page, **Batch** for successive captures, **Book** for a spread or the ID mode for front and back. To start from another app, share a supported image to RME or select it through **Import**.
-2. Review the preview before committing edits. Adjust the four corners in **Crop & straighten** or use **Shadow & glare** if uneven lighting obscures the page. For a book, check the gutter and reading order, then choose **Use both pages** or **Keep spread**. For an existing spread, use **Edit → Book split**.
+2. Review the preview before committing edits. For a new single camera page, **Save to RME** keeps the original directly from review. To adjust first, use **Review corners**. Move any of the four corners and four edges in **Crop & straighten** or use **Shadow & glare** if uneven lighting obscures the page. For a book, check the gutter and reading order, then choose **Use both pages** or **Keep spread**. For an existing spread, use **Edit → Book split**.
 3. For text, run OCR and tap a passage to compare it with the page. Correct errors before copying text or making a searchable PDF. For a spreadsheet, review the table grid and cell values before export.
 4. Choose **Save to RME** to keep an editable library document. To deliver a separate file, choose the output below and select its destination or receiving app.
 
@@ -65,7 +65,7 @@ Computer delivery requires separate approval in RME Sync. Pausing delivery leave
 | Password-protected PDF | From document preview, choose **More → Password-protected PDF**, enter and confirm an opening password, then prepare the encrypted copy | Save or share the encrypted PDF and send the password separately |
 | Shared document | Prepared locally | Sent only after the user selects a target in Android Sharesheet |
 
-Office export supports the layouts described above. Importing a Word, Excel or PowerPoint file to convert it to PDF is unavailable in 1.9.2.
+Office export supports the layouts described above. Importing a Word, Excel or PowerPoint file to convert it to PDF is unavailable in 1.10.0.
 
 ## Translate recognized text
 
